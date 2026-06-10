@@ -72,4 +72,4 @@ The **Otaku Theme** uses pure CSS variables for easy customization:
 - Built-in support for the system `prefers-reduced-motion` to keep animations accessible.
 
 ---
-*Created by [akash02062005](https://github.com/akash02062005)*
+
